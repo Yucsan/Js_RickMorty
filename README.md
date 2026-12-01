@@ -2,13 +2,13 @@
 
 [English version](README.en.md)
 
-¡Bienvenido al multiverso de Rick & Morty! Un juego web interactivo desarrollado completamente desde cero con tecnologías web puras.
+¡Bienvenido al multiverso de Rick & Morty! Un juego web interactivo desarrollado con JavaScript, jQuery y jQuery UI.
 
 ## 🎮 Características del Juego
 
 - **Generador de Avatares**: Crea tu propio personaje personalizado
 - **Slider Interactivo**: Navegación fluida con Swiper.js
-- **Rompecabezas Drag & Drop**: Sistema de arrastrar y soltar programado a mano
+- **Rompecabezas Drag & Drop**: Lógica del juego programada a mano, con jQuery UI para arrastrar y soltar
 - **Múltiples Pantallas**: Experiencia de juego completa con diferentes niveles
 - **Interfaz Responsiva**: Adaptado para diferentes dispositivos
 
@@ -16,8 +16,8 @@
 
 - **HTML5**: Estructura semántica del juego
 - **CSS3**: Estilos personalizados y animaciones
-- **JavaScript Vanilla**: Lógica del juego programada desde cero
-- **jQuery**: Manipulación del DOM y eventos
+- **JavaScript**: Lógica del juego programada a mano
+- **jQuery y jQuery UI**: Manipulación del DOM, eventos y arrastrar y soltar
 - **Swiper.js**: Slider/carrusel para navegación
 
 ## 📸 Screenshots
@@ -65,8 +65,8 @@ Js_RickMorty/
 
 ## ✨ Destacados del Desarrollo
 
-- **Programación Manual**: Todo el código JavaScript desarrollado desde cero
-- **Drag & Drop Nativo**: Sistema de arrastrar y soltar implementado sin librerías
+- **Programación Manual**: Lógica del juego escrita a mano
+- **Drag & Drop**: Sistema de arrastrar y soltar implementado con jQuery UI
 - **Responsive Design**: Adaptable a móviles y escritorio
 - **Primer Proyecto JS**: Demuestra evolución y aprendizaje en desarrollo web
 
@@ -79,13 +79,8 @@ Js_RickMorty/
 
 ## 🌟 Demo
 
-Puedes jugar directamente abriendo `index.html` en tu navegador o visitando: [Demo en vivo](https://yucsan.github.io/Js_RickMorty/)
+Puedes jugar directamente abriendo `index.html` en tu navegador.
 
 ## 👨‍💻 Autor
 
 **Yucsan** - Desarrollador Full Stack
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT - mira el archivo [LICENSE.md](LICENSE.md) para detalles.
-
