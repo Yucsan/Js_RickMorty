@@ -1,5 +1,7 @@
 # 🛸 Rick & Morty - Juego Web Interactivo
 
+[English version](README.en.md)
+
 ¡Bienvenido al multiverso de Rick & Morty! Un juego web interactivo desarrollado completamente desde cero con tecnologías web puras.
 
 ## 🎮 Características del Juego
